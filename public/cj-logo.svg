@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="380 235 775 525" role="img" aria-label="CJ">
+  <defs>
+    <linearGradient id="cj-c" x1="520" y1="370" x2="760" y2="643" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3FE0F7"/>
+      <stop offset="0.55" stop-color="#1C8FD0"/>
+      <stop offset="1" stop-color="#2FB57A"/>
+    </linearGradient>
+    <linearGradient id="cj-j" x1="1040" y1="370" x2="800" y2="643" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#A3EC7A"/>
+      <stop offset="1" stop-color="#1F8A3E"/>
+    </linearGradient>
+    <linearGradient id="cj-green" x1="700" y1="300" x2="1130" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7EDC5C"/>
+      <stop offset="1" stop-color="#2E9E4A"/>
+    </linearGradient>
+    <linearGradient id="cj-blue" x1="400" y1="520" x2="860" y2="700" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22B8F2"/>
+      <stop offset="0.6" stop-color="#1A6FC0"/>
+      <stop offset="1" stop-color="#2AA9EE"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Upper orbit (green) -->
+  <path fill="url(#cj-green)" d="M695 358 C820 290 940 250 1020 255 C1100 260 1142 302 1132 362 C1124 410 1092 460 1052 502 C1084 455 1108 406 1106 362 C1104 314 1068 284 1010 286 C930 289 820 318 695 358 Z"/>
+
+  <!-- Lower orbit (blue) -->
+  <path fill="url(#cj-blue)" d="M480 503 C428 562 394 616 398 662 C403 716 470 744 562 741 C662 738 772 702 862 660 C762 692 662 713 572 713 C492 713 442 692 438 652 C435 612 450 562 480 503 Z"/>
+
+  <!-- C -->
+  <path fill="url(#cj-c)" d="M857 370 L805 437 L648 437 C598 437 560 468 556 508 C552 546 576 570 616 570 L757 570 L705 643 L604 643 C534 643 488 600 493 538 C500 440 566 370 656 370 Z"/>
+
+  <!-- J -->
+  <path fill="url(#cj-j)" d="M972 370 L1054 370 L1022 552 C1012 606 978 643 924 643 L738 643 L790 570 L902 570 C922 570 935 558 939 540 Z"/>
+</svg>

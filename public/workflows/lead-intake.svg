@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <rect width="960" height="540" fill="#FAFBF9"/>
+  <rect x="0" y="0" width="960" height="52" fill="#FFFFFF"/>
+  <line x1="0" y1="52" x2="960" y2="52" stroke="#D9E1E8"/>
+  <rect x="24" y="15" width="22" height="22" rx="6" fill="#1B5E3F"/>
+  <path d="M31 26l3 3 6-6" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="58" y="31" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="700" fill="#0B1B2E">01 · Lead Intake &amp; Instant Follow-Up</text>
+  <rect x="786" y="14" width="150" height="24" rx="12" fill="#E6F2EC"/>
+  <text x="861" y="30" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="600" fill="#1B5E3F">STARTER BLUEPRINT</text>
+
+  <!-- Canvas grid dots -->
+  <g fill="#CBD5E1" opacity="0.55">
+    <circle cx="80" cy="110" r="1.5"/><circle cx="160" cy="110" r="1.5"/><circle cx="240" cy="110" r="1.5"/><circle cx="320" cy="110" r="1.5"/><circle cx="400" cy="110" r="1.5"/><circle cx="480" cy="110" r="1.5"/><circle cx="560" cy="110" r="1.5"/><circle cx="640" cy="110" r="1.5"/><circle cx="720" cy="110" r="1.5"/><circle cx="800" cy="110" r="1.5"/><circle cx="880" cy="110" r="1.5"/>
+    <circle cx="80" cy="190" r="1.5"/><circle cx="160" cy="190" r="1.5"/><circle cx="240" cy="190" r="1.5"/><circle cx="320" cy="190" r="1.5"/><circle cx="400" cy="190" r="1.5"/><circle cx="480" cy="190" r="1.5"/><circle cx="560" cy="190" r="1.5"/><circle cx="640" cy="190" r="1.5"/><circle cx="720" cy="190" r="1.5"/><circle cx="800" cy="190" r="1.5"/><circle cx="880" cy="190" r="1.5"/>
+    <circle cx="80" cy="270" r="1.5"/><circle cx="160" cy="270" r="1.5"/><circle cx="240" cy="270" r="1.5"/><circle cx="320" cy="270" r="1.5"/><circle cx="400" cy="270" r="1.5"/><circle cx="480" cy="270" r="1.5"/><circle cx="560" cy="270" r="1.5"/><circle cx="640" cy="270" r="1.5"/><circle cx="720" cy="270" r="1.5"/><circle cx="800" cy="270" r="1.5"/><circle cx="880" cy="270" r="1.5"/>
+    <circle cx="80" cy="350" r="1.5"/><circle cx="160" cy="350" r="1.5"/><circle cx="240" cy="350" r="1.5"/><circle cx="320" cy="350" r="1.5"/><circle cx="400" cy="350" r="1.5"/><circle cx="480" cy="350" r="1.5"/><circle cx="560" cy="350" r="1.5"/><circle cx="640" cy="350" r="1.5"/><circle cx="720" cy="350" r="1.5"/><circle cx="800" cy="350" r="1.5"/><circle cx="880" cy="350" r="1.5"/>
+    <circle cx="80" cy="430" r="1.5"/><circle cx="160" cy="430" r="1.5"/><circle cx="240" cy="430" r="1.5"/><circle cx="320" cy="430" r="1.5"/><circle cx="400" cy="430" r="1.5"/><circle cx="480" cy="430" r="1.5"/><circle cx="560" cy="430" r="1.5"/><circle cx="640" cy="430" r="1.5"/><circle cx="720" cy="430" r="1.5"/><circle cx="800" cy="430" r="1.5"/><circle cx="880" cy="430" r="1.5"/>
+  </g>
+
+  <!-- Connectors -->
+  <path d="M480 148 V192" stroke="#94A3B8" stroke-width="2" fill="none"/>
+  <path d="M480 264 V308" stroke="#94A3B8" stroke-width="2" fill="none"/>
+  <path d="M480 356 H240 V394" stroke="#1B5E3F" stroke-width="2" fill="none"/>
+  <path d="M480 356 H720 V394" stroke="#2B6CB0" stroke-width="2" fill="none"/>
+  <circle cx="480" cy="356" r="4" fill="#0B1B2E"/>
+
+  <!-- Trigger Node -->
+  <rect x="330" y="84" width="300" height="64" rx="12" fill="#FFFFFF" stroke="#2B6CB0" stroke-width="1.5"/>
+  <rect x="346" y="99" width="66" height="20" rx="5" fill="#EBF3FA"/>
+  <text x="379" y="113" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="600" fill="#1E5288">TRIGGER</text>
+  <text x="424" y="114" font-family="Inter, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#0B1B2E">Form Submitted</text>
+  <text x="346" y="136" font-family="Inter, system-ui, sans-serif" font-size="11.5" fill="#52606D">Apply source tag · Deduplicate existing contact</text>
+
+  <!-- Action Node -->
+  <rect x="330" y="192" width="300" height="72" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="346" y="207" width="62" height="20" rx="5" fill="#E6F2EC"/>
+  <text x="377" y="221" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="600" fill="#1B5E3F">ACTION</text>
+  <text x="420" y="222" font-family="Inter, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#0B1B2E">Instant Confirmation</text>
+  <text x="346" y="244" font-family="Inter, system-ui, sans-serif" font-size="11.5" fill="#52606D">SMS + email reply · Move to New Lead stage</text>
+
+  <!-- Condition Pill -->
+  <rect x="380" y="308" width="200" height="44" rx="22" fill="#0B1B2E"/>
+  <text x="480" y="335" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#FFFFFF">Replied within 2 hrs?</text>
+
+  <!-- Branch Labels -->
+  <rect x="210" y="344" width="60" height="22" rx="11" fill="#E6F2EC"/>
+  <text x="240" y="359" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700" fill="#1B5E3F">YES</text>
+  <rect x="692" y="344" width="56" height="22" rx="11" fill="#EBF3FA"/>
+  <text x="720" y="359" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700" fill="#1E5288">NO</text>
+
+  <!-- Left Outcome -->
+  <rect x="90" y="394" width="300" height="82" rx="12" fill="#FFFFFF" stroke="#1B5E3F" stroke-width="1.5"/>
+  <rect x="108" y="411" width="76" height="20" rx="5" fill="#1B5E3F"/>
+  <text x="146" y="425" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="600" fill="#FFFFFF">QUALIFIED</text>
+  <text x="108" y="452" font-family="Inter, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#0B1B2E">Notify Owner &amp; Book Call</text>
+  <text x="108" y="468" font-family="Inter, system-ui, sans-serif" font-size="11.5" fill="#52606D">Stop nurture · Send calendar link · Create task</text>
+
+  <!-- Right Outcome -->
+  <rect x="570" y="394" width="300" height="82" rx="12" fill="#FFFFFF" stroke="#2B6CB0" stroke-width="1.5"/>
+  <rect x="588" y="411" width="72" height="20" rx="5" fill="#EBF3FA"/>
+  <text x="624" y="425" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="600" fill="#1E5288">NURTURE</text>
+  <text x="588" y="452" font-family="Inter, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#0B1B2E">3-Step Follow-Up</text>
+  <text x="588" y="468" font-family="Inter, system-ui, sans-serif" font-size="11.5" fill="#52606D">Day 1 reminder · Day 3 proof · Day 7 check-in</text>
+</svg>

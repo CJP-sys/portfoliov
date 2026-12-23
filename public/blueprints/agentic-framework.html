@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Agentic Framework — Starter Blueprint</title>
+<meta name="robots" content="noindex">
+<style>
+  :root {
+    --paper: #fafbf9; --surface: #ffffff; --ink: #0b1b2e; --muted: #52606d;
+    --line: rgba(11, 27, 46, 0.12); --line-strong: rgba(11, 27, 46, 0.22);
+    --tint: #f1f4f0; --accent: #1b5e3f; --accent-soft: rgba(27, 94, 63, 0.10);
+    --blue: #2b6cb0; --blue-soft: rgba(43, 108, 176, 0.10); --radius: 14px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #0d1726; --surface: #121f33; --ink: #ebf0f5; --muted: #94a3b8;
+      --line: rgba(235, 240, 245, 0.10); --line-strong: rgba(235, 240, 245, 0.20);
+      --tint: #16243a; --accent: #4fc48c; --accent-soft: rgba(52, 155, 106, 0.16);
+      --blue: #7ab3e6; --blue-soft: rgba(91, 155, 213, 0.16);
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body { background: var(--paper); color: var(--ink); font: 15px/1.6 ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif; -webkit-font-smoothing: antialiased; }
+  .doc { max-width: 820px; margin: 0 auto; padding: 48px 24px 72px; }
+  .bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 20px; }
+  .tag, .status { font: 600 11px/1 ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: 0.08em; text-transform: uppercase; padding: 7px 11px; border-radius: 999px; }
+  .tag { color: var(--blue); background: var(--blue-soft); }
+  .status { color: var(--accent); background: var(--accent-soft); }
+  h1 { font-size: clamp(28px, 4.6vw, 42px); line-height: 1.08; letter-spacing: -0.028em; margin: 0 0 12px; }
+  .lede { color: var(--muted); font-size: 17px; margin: 0 0 28px; max-width: 62ch; }
+  .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-bottom: 28px; }
+  .card { padding: 18px; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--line); }
+  .card small { display: block; font: 600 11px/1.2 ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--accent); letter-spacing: 0.07em; text-transform: uppercase; margin-bottom: 6px; }
+  .card b { display: block; font-size: 15.5px; margin-bottom: 6px; }
+  .card p { margin: 0; font-size: 13.5px; color: var(--muted); }
+  h2 { font-size: 19px; letter-spacing: -0.015em; margin: 32px 0 12px; display: flex; align-items: baseline; gap: 10px; }
+  h2 i { font: 600 12px/1 ui-monospace, SFMono-Regular, Menlo, monospace; font-style: normal; color: var(--accent); }
+  ul.rules { margin: 0; padding: 18px 20px 18px 36px; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--line); }
+  ul.rules li { margin: 7px 0; font-size: 14px; }
+  ul.rules b { color: var(--ink); }
+  footer { margin-top: 44px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12.5px; }
+  @media (max-width: 620px) { .grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+  <main class="doc">
+    <div class="bar">
+      <span class="tag">How I Build With AI</span>
+      <span class="status">Starter Blueprint</span>
+    </div>
+    <h1>The Agentic Framework</h1>
+    <p class="lede">The operating rules, tool boundaries, and verification loops I use when building AI-assisted products and client automation agents.</p>
+
+    <div class="grid">
+      <div class="card">
+        <small>Layer 01 · Context</small>
+        <b>Grounded Inputs Only</b>
+        <p>Every prompt receives explicit product truth, schema contracts, and source documents—no open-ended guessing or unverified claims.</p>
+      </div>
+      <div class="card">
+        <small>Layer 02 · Tools</small>
+        <b>Least-Privilege Actions</b>
+        <p>Read-only retrieval stays separated from write actions like CRM updates, webhooks, or outbound client emails.</p>
+      </div>
+      <div class="card">
+        <small>Layer 03 · Safety</small>
+        <b>Human-in-the-Loop Gates</b>
+        <p>External messages, billing edits, and low-confidence outputs pause for approval with clear fallback routing.</p>
+      </div>
+      <div class="card">
+        <small>Layer 04 · Quality</small>
+        <b>Check → Inspect → Ship</b>
+        <p>Every workflow or code change is tested against real edge cases, build/type checks, and visual inspection before delivery.</p>
+      </div>
+    </div>
+
+    <h2><i>01</i>Core principles for reliable AI systems</h2>
+    <ul class="rules">
+      <li><b>Deterministic before probabilistic:</b> Use plain code, validation schemas, and routing rules wherever logic is exact; reserve models for language, classification, and synthesis.</li>
+      <li><b>Traceable outputs:</b> Log inputs, retrieved sources, tool calls, and errors so issues can be diagnosed quickly.</li>
+      <li><b>Modular swaps:</b> Isolate prompts, model providers, and vector stores behind clean adapters so models can change without rewriting the app.</li>
+      <li><b>Graceful failure:</b> Always define timeout, retry, and human handoff behavior when an API or model returns unexpected output.</li>
+    </ul>
+
+    <footer>Reference engineering framework by Chrisjohn Pacay (@CJP-sys). Applied to web apps, RAG assistants, and automated business workflows.</footer>
+  </main>
+</body>
+</html>

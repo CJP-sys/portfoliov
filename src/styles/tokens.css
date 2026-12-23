@@ -1,0 +1,154 @@
+:root {
+  /* Brand palette: Forest Green (primary accent) + Cool Blue (secondary accent)
+     balanced with muted sage, deep navy, and soft neutral tones. */
+  --navy:       #0B1B2E;   /* primary text, dark accents */
+  --navy-ink:   #06101E;   /* deepest navy for dark surfaces */
+  --cream:      #F4F6F3;   /* soft neutral sage-tinted page bg */
+  --white:      #FFFFFF;
+  --sage:       #7C9082;   /* muted sage balance tone */
+  --sage-soft:  #E6ECE7;   /* soft sage surface tint */
+  --muted:      #52606D;   /* slate-neutral secondary text */
+  --divider:    rgba(11, 27, 46, 0.10);
+
+  /* Primary accent: Forest Green */
+  --accent:       #1B5E3F;
+  --accent-hover: #154B32;
+  --accent-ink:   #175337; /* WCAG AA+ on cream/white */
+  --accent-soft:  rgba(27, 94, 63, 0.10);
+  --accent-border:rgba(27, 94, 63, 0.24);
+  --accent-rgb:   27, 94, 63;
+
+  /* Secondary accent: Cool Blue */
+  --blue:         #2B6CB0;
+  --blue-hover:   #22558C;
+  --blue-ink:     #1E5288; /* WCAG AA+ on cream/white */
+  --blue-soft:    rgba(43, 108, 176, 0.10);
+  --blue-border:  rgba(43, 108, 176, 0.24);
+  --blue-rgb:     43, 108, 176;
+
+  /* Legacy accent aliases mapped to primary forest green (zero orange) */
+  --orange:       var(--accent);
+  --orange-hover: var(--accent-hover);
+  --orange-ink:   var(--accent-ink);
+
+  --success:    #1B5E3F;
+  --error:      #C53B3B;
+
+  /* Brands section - neutral logo plate so client marks read cleanly */
+  --brands-chip-bg:     #FAFBF9;
+  --brands-chip-border: rgba(11, 27, 46, 0.10);
+
+  /* Typography: Geist primary, Inter fallback, JetBrains Mono for technical details */
+  --font-display: 'Geist', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-sans:    'Geist', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono:    'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --fs-display: clamp(48px, 7.5vw, 112px);
+  --fs-h2: clamp(30px, 3.6vw, 52px);
+  --fs-h3: clamp(20px, 1.8vw, 26px);
+  --fs-body: 15px;
+  --fs-eyebrow: 11.5px;
+  --fs-nav: 15px;
+  --lh-tight: 1.02;
+  --lh-heading: 1.2;
+  --lh-body: 1.6;
+  --ls-display: -0.03em;
+  --ls-eyebrow: 0.12em;
+
+  /* Layout */
+  --container-x: clamp(24px, 6vw, 96px);
+  --section-pad-y: clamp(96px, 11vh, 148px);
+  --radius-card: 18px;
+  --radius-pill: 999px;
+  --radius-circle: 50%;
+
+  /* Shadows - restrained, natural elevation */
+  --shadow-soft: 0 16px 40px -20px rgba(11, 27, 46, 0.18);
+  --shadow-card: 0 24px 64px -28px rgba(6, 16, 30, 0.22);
+  --shadow-btn: 0 4px 14px -6px rgba(11, 27, 46, 0.22);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --dur-fast: 150ms;
+  --dur-med: 300ms;
+  --dur-slow: 520ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ============================================
+   SHELL + THEME (rail layout)
+   ============================================ */
+:root {
+  --rail-w: 0px;
+  --panel-x: clamp(20px, 4vw, 64px);
+
+  /* Surfaces */
+  --paper:       #FAFBF9;
+  --line:        rgba(11, 27, 46, 0.11);
+  --line-strong: rgba(11, 27, 46, 0.22);
+  --tint:        rgba(11, 27, 46, 0.04);
+  --tint-strong: rgba(11, 27, 46, 0.08);
+  --glass:       rgba(250, 251, 249, 0.86);
+  --plate:       #F4F6F3;
+  --panel-dark:  #06101E;
+
+  /* Verified badge - cool blue platform signal */
+  --verified:    #2B6CB0;
+  --plate-ink:   #0B1B2E;
+}
+
+@media (min-width: 1100px) {
+  :root { --rail-w: 304px; }
+}
+
+/* ---------- Dark theme ---------- */
+[data-theme='dark'] {
+  --cream:        #08101C;
+  --paper:        #0D1726;
+  --white:        #121F33;
+  --navy:         #EBF0F5;
+  --navy-ink:     #050A12;
+  --sage:         #7A9B88;
+  --sage-soft:    #14221D;
+  --muted:        #94A3B8;
+  --divider:      rgba(235, 240, 245, 0.10);
+  --line:         rgba(235, 240, 245, 0.09);
+  --line-strong:  rgba(235, 240, 245, 0.18);
+  --tint:         rgba(235, 240, 245, 0.05);
+  --tint-strong:  rgba(235, 240, 245, 0.09);
+  --glass:        rgba(13, 23, 38, 0.84);
+
+  --accent:       #349B6A;
+  --accent-hover: #43B37D;
+  --accent-ink:   #4FC48C;
+  --accent-soft:  rgba(52, 155, 106, 0.14);
+  --accent-border:rgba(52, 155, 106, 0.30);
+  --accent-rgb:   52, 155, 106;
+
+  --blue:         #5B9BD5;
+  --blue-hover:   #74ADE0;
+  --blue-ink:     #7AB3E6;
+  --blue-soft:    rgba(91, 155, 213, 0.14);
+  --blue-border:  rgba(91, 155, 213, 0.30);
+  --blue-rgb:     91, 155, 213;
+
+  --orange:       var(--accent);
+  --orange-hover: var(--accent-hover);
+  --orange-ink:   var(--accent-ink);
+  --verified:     #5B9BD5;
+
+  --panel-dark:   #0D1726;
+  --brands-chip-bg:     #F4F6F3;
+  --brands-chip-border: rgba(235, 240, 245, 0.14);
+  --shadow-soft:  0 16px 40px -20px rgba(0, 0, 0, 0.65);
+  --shadow-card:  0 24px 64px -28px rgba(0, 0, 0, 0.75);
+  --shadow-btn:   0 4px 14px -6px rgba(0, 0, 0, 0.6);
+}

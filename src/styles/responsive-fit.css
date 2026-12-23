@@ -1,0 +1,52 @@
+/* Responsive fit: preserve the existing visual system while giving fixed
+   desktop views more room on short laptop screens and preventing long copy
+   from forcing cards wider than their available column. */
+
+.pgrid__title,
+.pgrid__lede,
+.bento__title,
+.bento__desc,
+.app-card__name,
+.app-card__desc {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 1100px) and (max-height: 760px) {
+  .home,
+  .pgrid {
+    padding-top: clamp(14px, 2.4vh, 22px);
+    padding-bottom: clamp(12px, 2vh, 20px);
+    gap: clamp(10px, 1.5vh, 14px);
+  }
+
+  .home__title { font-size: clamp(28px, 3.1vw, 54px); }
+  .home__lede { margin-top: 8px; font-size: clamp(13px, 0.95vw, 18px); }
+  .home .tools-marquee__track { padding-block: 10px; }
+  .home__glass--showcase { padding: clamp(10px, 1.4vh, 18px); }
+  .bento--home .bento__card--about .bento__photo { width: clamp(72px, 5.8vw, 100px); }
+  .bento--home .bento__badge-ring { width: clamp(64px, 5.4vw, 84px); height: clamp(64px, 5.4vw, 84px); }
+
+  .pgrid__head { gap: 5px; }
+  .pgrid__title { font-size: clamp(26px, 2.6vw, 44px); }
+  .pgrid__lede { font-size: clamp(13px, 0.9vw, 16px); }
+
+  .agrid__glass {
+    grid-template-columns: minmax(0, 1.15fr) minmax(230px, 0.85fr);
+    gap: 16px;
+  }
+  .agrid__copy { gap: clamp(6px, 1vh, 12px); }
+  .agrid__cap { padding-block: clamp(5px, 0.7vh, 9px); }
+
+  .cgrid__aside { gap: clamp(8px, 1.4vh, 16px); }
+  .cgrid__faq-q { padding-block: clamp(6px, 0.9vh, 9px); }
+  .cgrid__form { gap: clamp(8px, 1.1vh, 12px); }
+  .cgrid__form,
+  .cgrid__aside { padding-block: clamp(12px, 1.7vh, 20px); }
+}
+
+@media (max-width: 639px) {
+  .pgrid__title { font-size: clamp(28px, 8vw, 36px); }
+  .pgrid__lede { font-size: 14px; }
+  .cgrid__mail { max-width: 100%; }
+}

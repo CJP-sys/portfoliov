@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="blueGrad" x1="120" y1="200" x2="300" y2="350" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#40EFFF"/>
+      <stop offset="0.4" stop-color="#00A8F4"/>
+      <stop offset="1" stop-color="#006CC0"/>
+    </linearGradient>
+    <linearGradient id="greenGrad" x1="280" y1="150" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9FFF40"/>
+      <stop offset="0.6" stop-color="#5ED020"/>
+      <stop offset="1" stop-color="#208C18"/>
+    </linearGradient>
+    <linearGradient id="blueSwoosh" x1="100" y1="250" x2="300" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0094FF" stop-opacity="0"/>
+      <stop offset="0.4" stop-color="#00AFFF"/>
+      <stop offset="1" stop-color="#55E5FF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="greenSwoosh" x1="400" y1="250" x2="200" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#45C418" stop-opacity="0"/>
+      <stop offset="0.4" stop-color="#8BF536"/>
+      <stop offset="1" stop-color="#C0FF60" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Blue Orbit Swoosh (Bottom Left) -->
+  <path d="M330 335 C 260 375, 140 405, 95 345 C 65 305, 85 225, 155 175"
+        stroke="url(#blueSwoosh)" stroke-width="16" stroke-linecap="round" fill="none" />
+
+  <!-- Green Orbit Swoosh (Top Right) -->
+  <path d="M185 175 C 255 135, 375 105, 420 165 C 450 205, 430 285, 360 335"
+        stroke="url(#greenSwoosh)" stroke-width="16" stroke-linecap="round" fill="none" />
+
+  <!-- Letter C -->
+  <path d="M 280 180 L 190 180 C 130 180, 105 230, 105 260 C 105 290, 130 340, 190 340 L 250 340 L 285 290 L 215 290 C 185 290, 175 275, 175 260 C 175 245, 190 230, 220 230 L 280 230 L 295 180 Z"
+        fill="url(#blueGrad)" />
+
+  <!-- Letter J -->
+  <path d="M 385 180 L 300 180 L 265 230 L 315 230 L 315 310 C 315 340, 300 355, 265 355 C 235 355, 225 340, 225 330 L 180 330 C 180 365, 215 395, 270 395 C 340 395, 380 355, 380 295 L 380 180 Z"
+        fill="url(#greenGrad)" />
+</svg>
